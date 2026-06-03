@@ -1,5 +1,17 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org) 16 (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/) 5
+- **UI:** [React](https://react.dev/) 19
+- **3D / WebXR:** [Three.js](https://threejs.org/) with [React Three Fiber](https://docs.pmnd.rs/react-three-fiber) & [Drei](https://github.com/pmndrs/drei) & [React Three XR](https://github.com/pmndrs/xr)
+- **Animation:** [GSAP](https://gsap.com/) 3
+- **Smooth Scrolling:** [Lenis](https://lenis.darkroom.engineering/)
+- **Video Streaming:** [HLS.js](https://github.com/video-dev/hls.js)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/) 4
+- **Linting:** [ESLint](https://eslint.org/) 9
+
 ## Getting Started
 
 First, run the development server:
